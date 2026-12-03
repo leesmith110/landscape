@@ -12282,6 +12282,11 @@ landscape:
             logo: logiq.svg
             crunchbase: https://www.crunchbase.com/organization/logiq
           - item:
+            name: Logit.io
+            homepage_url: https://logit.io/
+            logo: logit-io.svg
+            crunchbase: https://www.crunchbase.com/organization/logit-io
+          - item:
             name: Logstash
             homepage_url: https://www.elastic.co/logstash
             repo_url: https://github.com/elastic/logstash
